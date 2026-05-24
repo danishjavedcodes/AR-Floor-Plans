@@ -3,6 +3,8 @@ import os
 from werkzeug.utils import secure_filename
 from image_to_glb import image_to_colored_glb
 
+import utils.transport
+import utils.session
 app = Flask(__name__)
 app.config['UPLOAD_FOLDER'] = 'static/textures'
 app.config['MODEL_FOLDER'] = 'static/models'
